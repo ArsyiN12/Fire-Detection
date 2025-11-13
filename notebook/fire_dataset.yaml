@@ -1,0 +1,6 @@
+# fire_dataset.yaml
+train: D:/CompVis/fire-detection/notebook/Dataset/fire_dataset2/train/images
+val: D:/CompVis/fire-detection/notebook/Dataset/fire_dataset2/train/images
+
+nc: 1  # jumlah kelas (1 = api)
+names: ['fire']

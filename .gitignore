@@ -1,0 +1,99 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+
+# IDE dan Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+*.pdb
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE specific
+.vscode/settings.json
+.vscode/extensions.json
+
+# Frontend specific (React/Vue/Next.js)
+frontend/.next/
+frontend/out/
+frontend/.cache/
+
+# Backend specific
+backend/uploads/
+backend/temp/
+backend/.env
+
+# Python (jika ada model detection)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+py3.11/
+
+# Model files (jika ada)
+*.h5
+*.pb
+*.pth
+*.onnx
+*.weights
+models/saved/
+
+# AI/ML files
+*.pkl
+*.pickle
+.ipynb_checkpoints/
+
+# Datasets 
+runs/
+detect/
+Dataset/
